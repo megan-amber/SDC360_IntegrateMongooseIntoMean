@@ -6,7 +6,11 @@ const UserSchema = new Schema({
     lastName: String,
     email: String,
     username: String,
-    password: String
+    password: String,
+    created: {
+        type: Date,
+        default: Date.now
+    }
 });
 
 module.exports = mongoose.model('User', UserSchema);
